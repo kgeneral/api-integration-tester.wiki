@@ -1,5 +1,3 @@
-# To-do
-
 ## 기술 리서치
 
 ### 1. AWS Docker
