@@ -4,6 +4,3 @@
 
 ## liquibase
 - http://www.liquibase.org/
-
-## TODO
-- 테스트 용 환경(Junit 구동 등)과 Production 환경을 구분하여 동작하도록 설정
