@@ -7,5 +7,9 @@
 ### Null safety
 - https://kotlinlang.org/docs/reference/null-safety.html
 
+### Extensions for syntax sugar
+- https://kotlinlang.org/docs/reference/extensions.html
+
 ## 단점
 - https://github.com/arawn/kotlin-spring-example/blob/master/README.md
+
