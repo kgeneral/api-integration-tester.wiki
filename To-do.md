@@ -3,7 +3,7 @@
 ## 기술 리서치
 
 1. AWS Docker
-- AWS 쓰기 전에 Docker Local에서 배우고 정리, 개발셋팅 Local 먼저!
+* AWS 쓰기 전에 Docker Local에서 배우고 정리, 개발셋팅 Local 먼저!
 2. 호출할 Open-API 찾기
 3. View(React)
 4. Business(Spring Boot) 
