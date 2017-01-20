@@ -1,3 +1,7 @@
+## Spring-data-rest
+- Customizing HATEOAS Response
+- Querydsl 사용을 통해 여러 entity 를 1 Transaction 에 save 가능하도록 함
+
 ## 기술 리서치
 
 ### 1. AWS Docker
